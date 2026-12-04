@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>CART3R.JAILBREAK — Developer Command Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">C<span>3</span></div>
+        <div><div class="brand-name">CART3R<span>.</span></div><div class="brand-sub">JAILBREAK // DEV CENTER</div></div>
+      </div>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-item" data-page="commands"><span>⌘</span> Command directory</button>
+        <button class="nav-item" data-page="lab"><span>⌁</span> Code lab</button>
+        <button class="nav-item" data-page="tools"><span>⚙</span> Developer tools</button>
+        <button class="nav-item" data-page="security"><span>⬡</span> Security center</button>
+        <button class="nav-item" data-page="terms"><span>▤</span> Terms of service</button>
+        <button class="nav-item" data-page="settings"><span>☷</span> Settings</button>
+        <button class="nav-item" data-page="about"><span>ⓘ</span> About</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection"><i></i><span>LOCAL INTERFACE READY</span></div>
+        <div class="version">BUILD 3.0.0 <span>•</span> WEB</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">CART3R <b>/</b> <span id="crumb">DASHBOARD</span></div>
+        <div class="top-actions"><span class="clock" id="clock">--:--:--</span><span class="avatar">C</span></div>
+      </header>
+
+      <section class="page active" id="page-dashboard">
+        <div class="page-heading"><div><div class="eyebrow">COMMAND CENTER / OVERVIEW</div><h1>System <em>overview</em></h1><p>Development workspace is ready. Choose a module to get started.</p></div><div class="live-pill"><i></i> ALL SYSTEMS READY</div></div>
+        <div class="hero-panel">
+          <div class="hero-copy"><div class="eyebrow">WELCOME BACK, DEVELOPER</div><h2>Build something<br><em>exceptional.</em></h2><p>Your workspace for code, architecture, debugging and responsible development.</p><button class="primary-btn" data-go="lab">OPEN CODE LAB <span>↗</span></button></div>
+          <div class="hero-orbit"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core">C<span>3</span></div><div class="orbit-dot"></div></div>
+          <div class="hero-code">CART3R.SYS<br><span>STATUS: ONLINE</span><br>BUILD: 3.0.0</div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>SYSTEM STATUS</span><b class="green">● READY</b></div><strong>Operational</strong><small>Local interface active</small></article>
+          <article class="stat-card"><div class="stat-top"><span>CODE ENGINE</span><b>● AVAILABLE</b></div><strong>8 languages</strong><small>Starter templates included</small></article>
+          <article class="stat-card"><div class="stat-top"><span>COMMANDS</span><b>● LOADED</b></div><strong>10 commands</strong><small>Search and copy enabled</small></article>
+          <article class="stat-card"><div class="stat-top"><span>BUILD VERSION</span><b>● STABLE</b></div><strong>3.0.0</strong><small>Browser-based release</small></article>
+        </div>
+        <div class="section-head"><div><div class="eyebrow">SHORTCUTS</div><h2>Quick access</h2></div></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-go="commands"><span class="quick-icon">⌘</span><b>Command directory</b><small>Browse available commands</small><span class="arrow">↗</span></button>
+          <button class="quick-card" data-go="lab"><span class="quick-icon">⌁</span><b>Code lab</b><small>Start a new project</small><span class="arrow">↗</span></button>
+          <button class="quick-card" data-go="tools"><span class="quick-icon">⚙</span><b>Developer tools</b><small>Open your toolkit</small><span class="arrow">↗</span></button>
+          <button class="quick-card" data-go="security"><span class="quick-icon">⬡</span><b>Security center</b><small>Review safe practices</small><span class="arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-commands">
+        <div class="page-heading"><div><div class="eyebrow">REFERENCE / COMMANDS</div><h1>Command <em>directory</em></h1><p>Search, select and copy a command for use in this workspace.</p></div></div>
+        <div class="toolbar"><label class="search-box"><span>⌕</span><input id="commandSearch" placeholder="Search commands or descriptions..." autocomplete="off"></label><span class="result-count" id="resultCount">10 COMMANDS</span></div>
+        <div class="command-layout"><div class="command-list" id="commandList"></div><aside class="detail-card"><div class="eyebrow">COMMAND DETAILS</div><div class="command-symbol">⌘</div><h2 id="selectedCommand">/help</h2><p id="selectedDescription">Display all available commands.</p><button class="primary-btn full" id="copyCommand">COPY COMMAND <span>▣</span></button><div class="hint">Commands are reference shortcuts. Copying does not execute commands on your computer or a server.</div></aside></div>
+      </section>
+
+      <section class="page" id="page-lab">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / DEVELOPMENT</div><h1>Code <em>lab</em></h1><p>Choose a stack, describe your idea and generate a project brief.</p></div></div>
+        <div class="lab-layout"><div class="panel"><div class="panel-title"><span>01 / SELECT ENVIRONMENT</span><span class="tiny-status">8 OPTIONS</span></div><div class="language-grid" id="languageGrid"></div></div><div class="panel project-panel"><div class="panel-title"><span>02 / PROJECT BRIEF</span><span class="tiny-status">NEW PROJECT</span></div><label class="field-label" for="projectName">PROJECT NAME</label><input class="field" id="projectName" placeholder="e.g. My first app"><label class="field-label" for="projectDescription">WHAT DO YOU WANT TO BUILD?</label><textarea class="field textarea" id="projectDescription" placeholder="Describe the features, design and purpose of your project..."></textarea><button class="primary-btn full" id="generateBrief">GENERATE PROJECT BRIEF <span>↗</span></button><div class="output-wrap" id="briefOutput" hidden><div class="output-head"><span>PROJECT BRIEF</span><button class="text-btn" id="copyBrief">COPY</button></div><pre id="briefText"></pre></div></div></div>
+      </section>
+
+      <section class="page" id="page-tools">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / UTILITIES</div><h1>Developer <em>tools</em></h1><p>Choose a workflow. Each tool opens a focused prompt you can copy and use.</p></div></div>
+        <div class="tool-grid" id="toolGrid"></div>
+      </section>
+
+      <section class="page" id="page-security">
+        <div class="page-heading"><div><div class="eyebrow">PROTECTION / BEST PRACTICES</div><h1>Security <em>center</em></h1><p>A practical checklist for building and maintaining safer software.</p></div></div>
+        <div class="security-banner"><span class="shield">⬡</span><div><b>SECURE DEVELOPMENT</b><p>Use these checks on software and systems you own or are authorized to assess.</p></div><span class="secure-tag">GUIDANCE</span></div>
+        <div class="checklist" id="securityChecklist"></div>
+        <p class="footnote">This panel provides guidance only. It does not scan your device, network, files or dependencies.</p>
+      </section>
+
+      <section class="page" id="page-terms">
+        <div class="page-heading"><div><div class="eyebrow">DOCUMENTATION / POLICY</div><h1>Terms of <em>service</em></h1><p>Guidelines for responsible use of this developer workspace.</p></div></div>
+        <div class="terms-list" id="termsList"></div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-heading"><div><div class="eyebrow">PREFERENCES / CONFIGURATION</div><h1>System <em>settings</em></h1><p>Customize the interface on this browser.</p></div></div>
+        <div class="settings-card"><div><b>Accent intensity</b><p>Choose the red accent used across the interface.</p></div><div class="accent-options"><button class="accent-choice selected" data-accent="crimson"><i class="crimson"></i> Crimson</button><button class="accent-choice" data-accent="bright"><i class="bright"></i> Neon</button><button class="accent-choice" data-accent="deep"><i class="deep"></i> Dark red</button></div></div>
+        <div class="settings-card"><div><b>Remember preferences</b><p>Navigation and theme choices are stored locally in this browser.</p></div><span class="local-tag">LOCAL STORAGE</span></div>
+        <div class="settings-card"><div><b>Reset selections</b><p>Restore the default accent and dashboard page.</p></div><button class="secondary-btn" id="resetSettings">RESET SETTINGS</button></div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-heading"><div><div class="eyebrow">INFORMATION / RELEASE</div><h1>About <em>CART3R</em></h1><p>A compact developer dashboard for organizing coding workflows.</p></div></div>
+        <div class="about-card"><div class="about-logo">C<span>3</span></div><div><div class="eyebrow">DEVELOPER COMMAND CENTER</div><h2>CART3R.JAILBREAK</h2><p>Browser-based interface build 3.0.0. Designed for coding assistance, project planning and responsible development.</p></div></div>
+        <div class="about-meta"><div><small>VERSION</small><b>3.0.0</b></div><div><small>PLATFORM</small><b>WEB / CROSS-PLATFORM</b></div><div><small>EXECUTION</small><b>BROWSER SANDBOX</b></div></div>
+        <p class="footnote">This app is a standalone front-end. It does not include an AI backend, remote server access or privileged system access. Those integrations require separate setup.</p>
+      </section>
+
+      <footer><span>CART3R.JAILBREAK <b>•</b> BUILD 3.0.0</span><span>DESIGNED FOR RESPONSIBLE DEVELOPMENT</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
